@@ -12,7 +12,7 @@
     {ts}      毫秒时间戳
     {uuid}    随机 uuid4
 
-字段说明见 `docs/SOURCES.md`。
+字段说明见 README「数据模型」一节。
 """
 from __future__ import annotations
 

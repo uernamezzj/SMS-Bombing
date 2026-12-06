@@ -1,9 +1,0 @@
-# 核心功能只用标准库，无需安装任何依赖。
-# 下面两个是「过码」和「浏览器兜底」的可选依赖：
-
-# 图形码识别（豆瓣 / 沪江 / 很火 这几个源需要）
-# ddddocr>=1.4.11
-# Pillow>=10.0.0
-
-# 浏览器兜底（python -m smsbomb browser，连本机 --remote-debugging-port）
-# websocket-client>=1.7.0

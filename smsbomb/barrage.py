@@ -108,7 +108,7 @@ def run(engine: Engine, phone: str, minutes: float = 10.0,
                 s["closed"] = True
                 s["why"] = "发满%d次" % s["cap"]
                 continue
-            s["next"] = time.time() + s["window"]
+            s["next"] = time.time() if engine.dry_run else time.time() + s["window"]
 
         if all(x["closed"] for x in st.values()):
             if verbose:
@@ -124,14 +124,15 @@ def run(engine: Engine, phone: str, minutes: float = 10.0,
         "rows": rows,
     }
     out = ROOT / "logs" / ("barrage_%s.json" % time.strftime("%H%M%S"))
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not engine.dry_run:
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
     if verbose:
         print("\n总请求 %d 条 / %.1f 分钟" % (len(rows), minutes))
         for k, s in summary["by_key"].items():
             print("  %-11s %s 发 %d 成 %d %s" % (
                 k, "U" if st[k]["mode"] == "U" else "L", s["sent"], s["ok"],
                 ("CLOSED:" + s["why"]) if s["closed"] else "open"))
-        print("->", out)
+        print("->", "(dry-run，未落盘)" if engine.dry_run else out)
     summary["out"] = str(out)
     return summary

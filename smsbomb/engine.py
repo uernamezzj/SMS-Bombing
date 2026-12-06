@@ -44,6 +44,14 @@ class Engine:
         return res
 
     def _dispatch(self, src: Source, phone: str) -> dict:
+        spec = src.render(phone)
+        if self.dry_run:                            # 必须在 handler 之前短路
+            if src.handler:                         # 插件路径不渲染，明确告知
+                return {"verdict": "DRY_RUN", "status": 0,
+                        "body": "handler=%s（插件路径，dry-run 不发起请求）" % src.handler}
+            return {"verdict": "DRY_RUN", "status": 0,
+                    "body": json.dumps(spec, ensure_ascii=False)[:400]}
+
         if src.handler:
             fn = plugins.PLUGINS.get(src.handler)
             if fn is None:
@@ -51,10 +59,6 @@ class Engine:
                         "status": 0}
             return fn(phone, src)
 
-        spec = src.render(phone)
-        if self.dry_run:
-            return {"verdict": "DRY_RUN", "status": 0,
-                    "body": json.dumps(spec, ensure_ascii=False)[:400]}
         r = net.request(spec["url"], spec["method"], spec["headers"], spec["payload"])
         v = judge.verdict(r["body"], r["status"], tuple(src.ok_words) or None)
         return {"verdict": v, "body": judge.summarize(r["body"], 300),

@@ -142,5 +142,23 @@
   "status": "REAL",
   "received": 3,
   "note": "14:00/14:02 连成两枪，三站共享 60s 左右"
+ },
+ "caiyun": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "需要 Cy-Token，token 会掉；零到达"
+ },
+ "clssn": {
+  "sig": "",
+  "status": "BLOCKED_CAPTCHA",
+  "received": 0,
+  "note": "先要图形码，未打通"
+ },
+ "draw": {
+  "sig": "",
+  "status": "FIRST_FREE",
+  "received": 0,
+  "note": "首条免码，第 2 条起回 4011 要图形码"
  }
 }
