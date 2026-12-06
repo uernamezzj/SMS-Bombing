@@ -1,0 +1,146 @@
+{
+ "netease": {
+  "sig": "网易",
+  "status": "RATE_HARD",
+  "received": 1,
+  "note": "本号已锁：10 次全 403；只 12:18 那批(4条)出去过"
+ },
+ "netease_cg": {
+  "sig": "网易",
+  "status": "RATE_HARD",
+  "received": 1,
+  "note": "本号已打易盾标：errmsg need_yidun_validate_fail_enough；仅首枪 {} 成功"
+ },
+ "douban": {
+  "sig": "豆瓣网",
+  "status": "REAL",
+  "received": 4,
+  "note": "14:00:03 修复 OCR 后重试即中（换图重打），window≈180s；13:59 后仍可发"
+ },
+ "gaotu": {
+  "sig": "高途",
+  "status": "REAL",
+  "received": 2,
+  "note": "同一码8534重复下发"
+ },
+ "juhe": {
+  "sig": "天聚地合(苏州)",
+  "status": "REAL",
+  "received": 3,
+  "note": "12:03 一卡2条"
+ },
+ "ztgame": {
+  "sig": "巨人网络",
+  "status": "RATE_IP",
+  "received": 1,
+  "note": "success:false 操作过于频繁 = 未下发；编排器已修判定（频繁优先于成功）"
+ },
+ "weimob": {
+  "sig": "微盟",
+  "status": "REAL",
+  "received": 1,
+  "note": "浏览器点完就发，之前误判要腾讯点选"
+ },
+ "9377": {
+  "sig": "9377 游戏 GAMES",
+  "status": "DEAD_QUOTA",
+  "received": 8,
+  "note": "13:35 起 ret:-2 发送失败，14:00/14:01 仍 -2，本号配额已死"
+ },
+ "maoyan": {
+  "sig": "猫眼电影",
+  "status": "REAL",
+  "received": 1,
+  "note": "yoda 101190 拦截但真发，需浏览器 h5_fingerprint"
+ },
+ "muchong": {
+  "sig": "好未来",
+  "status": "QUOTA_OUT",
+  "received": 23,
+  "note": "13:31 打满 code:98，14:00 仍 98"
+ },
+ "eqxiu": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:55:08 零到达"
+ },
+ "diantoushi": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:55:20 零到达"
+ },
+ "daojia": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:55:33 零到达"
+ },
+ "16888": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:55:45 零到达"
+ },
+ "fenmi": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:55:57 零到达"
+ },
+ "kmszpt": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:56:10 零到达"
+ },
+ "lejiao": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:56:22 零到达"
+ },
+ "feeclouds": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:56:35 零到达"
+ },
+ "wbtrans": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:56:47 零到达"
+ },
+ "fkw": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:57:00 零到达"
+ },
+ "eheren": {
+  "sig": "",
+  "status": "HOLLOW",
+  "received": 0,
+  "note": "12:57:12 零到达"
+ },
+ "acadsoc": {
+  "sig": "阿卡索",
+  "status": "REAL",
+  "received": 3,
+  "note": "13:59/14:01 两枪连成，code:0；窗口>60s，日限10"
+ },
+ "henhuo": {
+  "sig": "速通互联 / 北京速通互联 / 北京云渚",
+  "status": "REAL",
+  "received": 3,
+  "note": "14:00/14:02 连成两枪，OCR 每次都过；狠货三家通道"
+ },
+ "hujiang": {
+  "sig": "沪江",
+  "status": "REAL",
+  "received": 3,
+  "note": "14:00/14:02 连成两枪，三站共享 60s 左右"
+ }
+}

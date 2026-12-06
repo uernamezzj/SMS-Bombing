@@ -1,0 +1,24 @@
+[project]
+name = "smsbomb"
+version = "1.0.0"
+description = "短信通道实收审计工具：判活、判真伪、判频控"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "uernamezzj" }]
+keywords = ["sms", "audit", "rate-limit", "captcha", "recon"]
+dependencies = []
+
+[project.optional-dependencies]
+captcha = ["ddddocr>=1.4.11", "Pillow>=10.0.0"]
+browser = ["websocket-client>=1.7.0"]
+
+[project.scripts]
+smsbomb = "smsbomb.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["smsbomb"]
