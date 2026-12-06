@@ -59,72 +59,6 @@
   "received": 23,
   "note": "13:31 打满 code:98，14:00 仍 98"
  },
- "eqxiu": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:55:08 零到达"
- },
- "diantoushi": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:55:20 零到达"
- },
- "daojia": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:55:33 零到达"
- },
- "16888": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:55:45 零到达"
- },
- "fenmi": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:55:57 零到达"
- },
- "kmszpt": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:56:10 零到达"
- },
- "lejiao": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:56:22 零到达"
- },
- "feeclouds": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:56:35 零到达"
- },
- "wbtrans": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:56:47 零到达"
- },
- "fkw": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:57:00 零到达"
- },
- "eheren": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "12:57:12 零到达"
- },
  "acadsoc": {
   "sig": "阿卡索",
   "status": "REAL",
@@ -142,12 +76,6 @@
   "status": "REAL",
   "received": 3,
   "note": "14:00/14:02 连成两枪，三站共享 60s 左右"
- },
- "caiyun": {
-  "sig": "",
-  "status": "HOLLOW",
-  "received": 0,
-  "note": "需要 Cy-Token，token 会掉；零到达"
  },
  "clssn": {
   "sig": "",
